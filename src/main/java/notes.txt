@@ -1,0 +1,33 @@
+A Program to show how to configure simple spring boot TaskScheduler and how to configure oneTime task, fixedDelay task, fixedRate task:
+Programs:
+* SpringBootSchedulerApplication8Application.java
+* SchedulerRunner.java
+* SchedulerService.java
+* SchedulerServiceImpl.java
+* SchedulerConfig.java
+* Task1.java
+* Task2.java
+* Task3.java
+Notes:
+
+Output:
+From Task2 class: Timestamp: Thu Sep 25 22:53:27 IST 2025, ThreadName: custom-scheduler-1
+From Task3 class: Timestamp: Thu Sep 25 22:53:27 IST 2025, ThreadName: custom-scheduler-2
+From main method in SpringBootSchedulerApplication8Application class.
+From Task1 class: Timestamp: Thu Sep 25 22:53:32 IST 2025, ThreadName: custom-scheduler-3
+From Task2 class: Timestamp: Thu Sep 25 22:53:37 IST 2025, ThreadName: custom-scheduler-1
+From Task3 class: Timestamp: Thu Sep 25 22:53:42 IST 2025, ThreadName: custom-scheduler-4
+From Task2 class: Timestamp: Thu Sep 25 22:53:47 IST 2025, ThreadName: custom-scheduler-2
+From Task2 class: Timestamp: Thu Sep 25 22:53:57 IST 2025, ThreadName: custom-scheduler-2
+From Task3 class: Timestamp: Thu Sep 25 22:53:57 IST 2025, ThreadName: custom-scheduler-1
+From Task2 class: Timestamp: Thu Sep 25 22:54:07 IST 2025, ThreadName: custom-scheduler-5
+From Task3 class: Timestamp: Thu Sep 25 22:54:12 IST 2025, ThreadName: custom-scheduler-3
+From Task2 class: Timestamp: Thu Sep 25 22:54:17 IST 2025, ThreadName: custom-scheduler-2
+From Task2 class: Timestamp: Thu Sep 25 22:54:27 IST 2025, ThreadName: custom-scheduler-2
+From Task3 class: Timestamp: Thu Sep 25 22:54:27 IST 2025, ThreadName: custom-scheduler-5
+From Task2 class: Timestamp: Thu Sep 25 22:54:37 IST 2025, ThreadName: custom-scheduler-3
+From Task3 class: Timestamp: Thu Sep 25 22:54:42 IST 2025, ThreadName: custom-scheduler-1
+From Task2 class: Timestamp: Thu Sep 25 22:54:47 IST 2025, ThreadName: custom-scheduler-2
+From Task2 class: Timestamp: Thu Sep 25 22:54:57 IST 2025, ThreadName: custom-scheduler-2
+From Task3 class: Timestamp: Thu Sep 25 22:54:57 IST 2025, ThreadName: custom-scheduler-4
+From Task2 class: Timestamp: Thu Sep 25 22:55:07 IST 2025, ThreadName: custom-scheduler-3
